@@ -1,0 +1,29 @@
+# .NET build outputs and IDE files
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+
+# Node and Nuxt generated files
+**/node_modules/
+**/.nuxt/
+**/.output/
+**/.nitro/
+**/.baked/
+**/dist/
+**/coverage/
+
+# Local configuration and runtime data
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/

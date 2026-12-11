@@ -1,0 +1,12 @@
+{
+  "name": "education-fake-db",
+  "version": "1.0.0",
+  "private": true,
+  "description": "In-memory education API example",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": { "node": ">=20" }
+}
